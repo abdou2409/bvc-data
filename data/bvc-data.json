@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:50:34.306Z",
+  "generated_at": "2026-12-22T21:14:31.151Z",
   "source_used": "TradingView (auto)",
   "source_log": [
     "Aucune saisie manuelle fournie",
@@ -8,19 +8,19 @@
   "quotes": [
     {
       "ticker": "ADH",
-      "price": 36.5
+      "price": 36
     },
     {
       "ticker": "ADI",
-      "price": 325
+      "price": 324.5
     },
     {
       "ticker": "AFI",
-      "price": 325
+      "price": 327
     },
     {
       "ticker": "AFM",
-      "price": 1239
+      "price": 1200
     },
     {
       "ticker": "AGM",
@@ -28,7 +28,7 @@
     },
     {
       "ticker": "AKT",
-      "price": 976.2
+      "price": 980.1
     },
     {
       "ticker": "ALM",
@@ -36,11 +36,11 @@
     },
     {
       "ticker": "ARD",
-      "price": 420
+      "price": 421.1
     },
     {
       "ticker": "ATH",
-      "price": 58.29
+      "price": 57.4
     },
     {
       "ticker": "ATL",
@@ -48,7 +48,7 @@
     },
     {
       "ticker": "ATW",
-      "price": 668
+      "price": 667.8
     },
     {
       "ticker": "BAL",
@@ -60,7 +60,7 @@
     },
     {
       "ticker": "BCP",
-      "price": 242
+      "price": 240.05
     },
     {
       "ticker": "BOA",
@@ -68,47 +68,47 @@
     },
     {
       "ticker": "CAP",
-      "price": 201.95
+      "price": 201.1
     },
     {
       "ticker": "CDM",
-      "price": 940
+      "price": 919
     },
     {
       "ticker": "CFG",
-      "price": 189
+      "price": 190
     },
     {
       "ticker": "CIH",
-      "price": 313.9
+      "price": 307
     },
     {
       "ticker": "CMA",
-      "price": 1264
+      "price": 1260
     },
     {
       "ticker": "CMG",
-      "price": 244.9
+      "price": 242
     },
     {
       "ticker": "CMT",
-      "price": 3984
+      "price": 3975
     },
     {
       "ticker": "COL",
-      "price": 70
+      "price": 69
     },
     {
       "ticker": "CRS",
-      "price": 17.9
+      "price": 17.5
     },
     {
       "ticker": "CSR",
-      "price": 169
+      "price": 167.5
     },
     {
       "ticker": "CTM",
-      "price": 765
+      "price": 760
     },
     {
       "ticker": "DHO",
@@ -132,7 +132,7 @@
     },
     {
       "ticker": "DYT",
-      "price": 338.7
+      "price": 337.25
     },
     {
       "ticker": "EQD",
@@ -140,23 +140,23 @@
     },
     {
       "ticker": "FBR",
-      "price": 278
+      "price": 276.95
     },
     {
       "ticker": "GAZ",
-      "price": 3600
+      "price": 3532
     },
     {
       "ticker": "GTM",
-      "price": 549.7
+      "price": 540
     },
     {
       "ticker": "HPS",
-      "price": 501
+      "price": 496
     },
     {
       "ticker": "IAM",
-      "price": 87.5
+      "price": 91.01
     },
     {
       "ticker": "IBC",
@@ -168,11 +168,11 @@
     },
     {
       "ticker": "INV",
-      "price": 106.7
+      "price": 99
     },
     {
       "ticker": "JET",
-      "price": 1350
+      "price": 1321
     },
     {
       "ticker": "LBV",
@@ -184,11 +184,11 @@
     },
     {
       "ticker": "LHM",
-      "price": 1570
+      "price": 1550
     },
     {
       "ticker": "M2M",
-      "price": 365.2
+      "price": 329.05
     },
     {
       "ticker": "MAB",
@@ -196,11 +196,11 @@
     },
     {
       "ticker": "MDP",
-      "price": 20.34
+      "price": 20.41
     },
     {
       "ticker": "MIC",
-      "price": 730
+      "price": 749.9
     },
     {
       "ticker": "MLE",
@@ -208,7 +208,7 @@
     },
     {
       "ticker": "MNG",
-      "price": 1147
+      "price": 1150
     },
     {
       "ticker": "MOX",
@@ -216,11 +216,11 @@
     },
     {
       "ticker": "MSA",
-      "price": 765
+      "price": 755.1
     },
     {
       "ticker": "MUT",
-      "price": 220
+      "price": 225
     },
     {
       "ticker": "NEJ",
@@ -228,7 +228,7 @@
     },
     {
       "ticker": "NKL",
-      "price": 44.99
+      "price": 43.63
     },
     {
       "ticker": "OUL",
@@ -236,19 +236,19 @@
     },
     {
       "ticker": "PRO",
-      "price": 1378
+      "price": 1420
     },
     {
       "ticker": "RDS",
-      "price": 160.7
+      "price": 160.5
     },
     {
       "ticker": "REB",
-      "price": 78.03
+      "price": 80
     },
     {
       "ticker": "RIS",
-      "price": 293.5
+      "price": 289.5
     },
     {
       "ticker": "S2M",
@@ -264,11 +264,11 @@
     },
     {
       "ticker": "SBM",
-      "price": 1929
+      "price": 1922
     },
     {
       "ticker": "SID",
-      "price": 1780
+      "price": 1766
     },
     {
       "ticker": "SLF",
@@ -276,35 +276,35 @@
     },
     {
       "ticker": "SMI",
-      "price": 3030
+      "price": 3014
     },
     {
       "ticker": "SNA",
-      "price": 42.48
+      "price": 41.59
     },
     {
       "ticker": "SNP",
-      "price": 248.95
+      "price": 247.9
     },
     {
       "ticker": "SOT",
-      "price": 309
+      "price": 307.7
     },
     {
       "ticker": "SRM",
-      "price": 415
+      "price": 414
     },
     {
       "ticker": "STR",
-      "price": 124.95
+      "price": 124.45
     },
     {
       "ticker": "T2S",
-      "price": 183
+      "price": 185.4
     },
     {
       "ticker": "TGC",
-      "price": 585
+      "price": 572
     },
     {
       "ticker": "TMA",
@@ -312,15 +312,15 @@
     },
     {
       "ticker": "TQM",
-      "price": 1400
+      "price": 1375
     },
     {
       "ticker": "UMR",
-      "price": 187.5
+      "price": 185
     },
     {
       "ticker": "VCN",
-      "price": 275
+      "price": 272.65
     },
     {
       "ticker": "WAA",
@@ -328,7 +328,7 @@
     },
     {
       "ticker": "ZDJ",
-      "price": 240.15
+      "price": 240
     }
   ]
 }
